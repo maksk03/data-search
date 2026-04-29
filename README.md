@@ -62,20 +62,6 @@ Poprawny wynik powinien zawierac:
 Benchmark OK: True
 ```
 
-## Budowanie EXE
-
-Do budowania EXE potrzebny jest PyInstaller. Najprosciej uruchomic:
-
-```powershell
-build_exe.bat
-```
-
-Skrypt zainstaluje PyInstaller i utworzy:
-
-```text
-DataSearchApp.exe
-```
-
 ## Jak uzywac aplikacji
 
 1. Uruchom program.
