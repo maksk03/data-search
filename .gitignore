@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+build/
+*.spec
+
+data/*.csv
+output/*
+!output/.gitkeep
